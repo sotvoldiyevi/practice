@@ -28,3 +28,19 @@ print("result1:", result1)
 
 result2 = greeting('Kevin')
 print("result2:", result2)
+
+print("===== Kyword & Default Arguments =====")
+
+
+def give_greeting(name, age=22):
+    print("give_greeting is executed")
+    return f"Hi {name}, you are {age} years old!"
+
+
+# Call
+
+result4 = give_greeting(name="Mrtin", age=25)
+print("result4:", result4)
+
+result3 = give_greeting('Alex')
+print("result3:", result3)
