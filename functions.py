@@ -38,9 +38,22 @@ def give_greeting(name, age=22):
 
 
 # Call
+result3 = give_greeting('Alex')
+print("result3:", result3)
 
 result4 = give_greeting(name="Mrtin", age=25)
 print("result4:", result4)
 
-result3 = give_greeting('Alex')
-print("result3:", result3)
+print("===== Scope =====")
+b = 200  # 3
+
+# Define
+
+
+def calculate(a):  # 2
+    c = a * b  # 1
+    print(f"the c value {c}")
+
+
+# Call
+calculate(5)
